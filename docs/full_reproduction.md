@@ -30,19 +30,24 @@ cd reproduction_workspace/single_cell_mechinterp
 export PYTHONPATH=.
 ```
 
-Each YAML config fixes preprocessing, cell caps, token limits, attention sampling, intervention type, random seeds, candidate-pair path, and output locations. Base seed 42 uses `configs/invariant_causal_*.yaml`; seeds 43, 44, 46, and 146 use the corresponding directories under `configs/invariant_multiseed/`.
+The four base YAML configs fix preprocessing, cell caps, token limits, and attention sampling. Base seed 42 uses `configs/invariant_causal_*.yaml`; intervention seeds 43, 44, 46, and 146 use the corresponding directories under `configs/invariant_multiseed/`. The multiseed configs deliberately reuse the base processed matrices and attention arrays while varying the intervention pair sample and random seed. This is why attention stability is not compared with causal-score stability in the paper.
 
 ## Per-environment model artifacts
 
-For each of the 20 seed-by-environment configurations, run:
+First generate the shared processed matrix and attention array once for each of the four base environment configs:
 
 ```bash
 python -m src.cli --config CONFIG.yaml prepare-data
 python -m src.cli --config CONFIG.yaml extract-attention --batch-size 8
+```
+
+Then run model intervention for all 20 configs: four base seed-42 configs plus four environments for each of seeds 43, 44, 46, and 146.
+
+```bash
 python scripts/run_causal_interventions.py --config CONFIG.yaml --device DEVICE
 ```
 
-`DEVICE` can be `cpu`, `cuda`, or `mps` if supported by the installed PyTorch build. Causal intervention runs checkpoint incrementally and resume by default.
+`DEVICE` can be `cpu`, `cuda`, or `mps` if supported by the installed PyTorch build. Causal intervention runs checkpoint incrementally and resume by default. Do not rerun preprocessing or attention for the multiseed configs; their relative retain-list path is not used because they consume the frozen base artifacts.
 
 The shared candidate panel can be rebuilt with `scripts/build_invariant_pairs.py`; its command-line interface requires one named processed matrix per environment and named DoRothEA/TRRUST reference files. The exact frozen pair lists are included in `configs/` and should be used when reproducing the paper rather than regenerating against newer annotation releases.
 
