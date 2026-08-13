@@ -1,0 +1,11 @@
+.DS_Store
+._*
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+reproduced/
+reproduction_workspace/single_cell_mechinterp/data/
+reproduction_workspace/single_cell_mechinterp/external/
+reproduction_workspace/single_cell_mechinterp/outputs/
+reproduction_workspace/subproject_26_identifiability_bounds/outputs/

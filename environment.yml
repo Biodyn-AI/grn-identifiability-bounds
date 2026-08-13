@@ -1,0 +1,11 @@
+name: grn-identifiability-bounds
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - matplotlib>=3.8,<4
+  - numpy>=1.26,<3
+  - pandas>=2.2,<3
+  - pytest>=8,<10
+  - scikit-learn>=1.5,<2
+  - scipy>=1.12,<2

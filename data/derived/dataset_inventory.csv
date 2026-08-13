@@ -1,0 +1,9 @@
+dataset_path,dataset_kind,n_cells,n_genes,file_size_gb
+single_cell_mechinterp/data/perturb/adamson/perturb_processed_symbols.h5ad,perturbation,68603,4888,0.5604
+single_cell_mechinterp/data/perturb/dixit/perturb_processed_symbols.h5ad,perturbation,19268,21713,0.6211
+single_cell_mechinterp/data/perturb/dixit_7_days/perturb_processed_symbols.h5ad,perturbation,33013,23111,1.3618
+single_cell_mechinterp/data/perturb/shifrut/perturb_processed_symbols.h5ad,perturbation,52236,33694,0.8117
+single_cell_mechinterp/data/raw/tabula_sapiens_immune.h5ad,raw_tissue,592317,60606,18.416
+single_cell_mechinterp/data/raw/tabula_sapiens_immune_subset_20000.h5ad,raw_tissue,20000,60606,1.6035
+single_cell_mechinterp/data/raw/tabula_sapiens_kidney.h5ad,raw_tissue,11376,60606,0.4191
+single_cell_mechinterp/data/raw/tabula_sapiens_lung.h5ad,raw_tissue,65847,60606,2.9773

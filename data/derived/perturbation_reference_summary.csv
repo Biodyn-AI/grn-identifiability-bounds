@@ -1,0 +1,5 @@
+dataset,status,dataset_path,error,n_cells,n_genes,n_control_cells,n_unique_conditions,n_used_conditions,n_cells_in_used_conditions,n_reference_sources,n_reference_edges,top_k_targets,min_cells
+adamson,ok,data/perturb/adamson/perturb_processed_symbols.h5ad,,68603,4888,24263,87,86,44340,86,171865,2000,20
+dixit_13d,ok,data/perturb/dixit/perturb_processed_symbols.h5ad,,19268,21713,6910,11,10,12358,10,19932,2000,20
+dixit_7d,ok,data/perturb/dixit_7_days/perturb_processed_symbols.h5ad,,33013,23111,10360,11,10,22653,10,19930,2000,20
+shifrut,ok,data/perturb/shifrut/perturb_processed_symbols.h5ad,,52236,33694,30683,21,20,21553,20,39876,2000,20

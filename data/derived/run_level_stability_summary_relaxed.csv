@@ -1,0 +1,7 @@
+subset,score_family,n_edges,median_cv,p90_cv,median_sign_consistency
+all,attention_mean_score,22,0.0,0.0,1.0
+all,causal_mean_abs_score,22,0.09729782387937055,0.3294675295090217,1.0
+all,invariance_score,22,0.15816974970667053,0.4237409791324896,1.0
+union_pos,attention_mean_score,22,0.0,0.0,1.0
+union_pos,causal_mean_abs_score,22,0.09729782387937055,0.3294675295090217,1.0
+union_pos,invariance_score,22,0.15816974970667053,0.4237409791324896,1.0

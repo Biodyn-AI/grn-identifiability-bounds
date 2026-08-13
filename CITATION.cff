@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this audit or its released tables, please cite the paper and this software release."
+title: "GRN Identifiability Bounds"
+type: software
+authors:
+  - family-names: Kendiukhov
+    given-names: Ihor
+repository-code: "https://github.com/Biodyn-AI/grn-identifiability-bounds"
+license: MIT
+version: 1.0.0
+date-released: 2026-08-13

@@ -1,0 +1,6 @@
+analysis,result,claim_grade
+Union-reference score separation,"attention: d=0.098, cluster CI [-0.174, 0.299]; causal: d=0.153, cluster CI [-0.072, 0.353]; invariance: d=0.155, cluster CI [-0.112, 0.399]",No robust separation
+Conditional cross-reference concordance,2/6 AUPR tests have BH q<0.05,"Limited, task-asymmetric concordance"
+Perturbation validation,0/9 AUPR tests have BH q<0.05,No multiplicity-corrected support
+Cell-state enrichment,0/5 tests have BH q<0.05,No corrected biological support
+Source-matched pathway enrichment,0/250 tested terms have BH q<0.05,No corrected pathway support
